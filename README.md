@@ -2,25 +2,24 @@
 
 Public distribution repository for **ArchiveUploader**, a Windows application that uploads authorized files to Internet Archive.
 
-The application source code is maintained separately in a **private** repository.
-
 ## Download
 
-Stable installers and portable packages will appear under [Releases](https://github.com/cartonart/archive-uploader-releases/releases) after testing and approval.
+- **[Latest releases](https://github.com/cartonart/archive-uploader-releases/releases)** — download Windows installers and portable packages.
+- **[v1.3.11 Beta 1](https://github.com/cartonart/archive-uploader-releases/releases/tag/v1.3.11-beta.1)** — the first tester prerelease. This is not yet a production-ready stable version.
+- **[מדריך שימוש בעברית / Hebrew user guide](USER_GUIDE_HE.md)** — setup, sign-in, uploading, advanced settings, known issues and troubleshooting.
 
-**No stable release has been published yet.** Do not download installers from issue attachments, third-party mirrors or unverified links.
+The application source code is maintained separately in a **private** repository. The public repository contains distribution files, documentation and issue tracking.
 
 ## Update policy
 
-- Stable users receive only stable release notifications by default.
-- Beta builds are labeled prerelease.
-- Updates require user approval and cannot be installed while uploads are active.
-- Release assets will include SHA-256 checksums.
+- Beta builds are labeled **Pre-release**.
+- Automatic in-app update checks and installation are **planned, not yet implemented** in the v1.3.11 beta. For now, check the Releases page manually.
+- Published assets include SHA-256 checksums for file-integrity checks.
 
 ## Security
 
-Windows SmartScreen and antivirus warnings are still possible for unsigned applications. Do not disable security protection to run an untrusted file.
+Windows SmartScreen or antivirus software may warn about unsigned applications. Download only from this repository's Releases page and **do not disable security controls** to run a blocked program. Only upload files you are authorized to publish.
 
 ## Support
 
-For app issues, use GitHub Issues in this public repository without posting login credentials, access keys, sensitive log entries or personal file paths.
+Report app bugs using [GitHub Issues](https://github.com/cartonart/archive-uploader-releases/issues), without posting login credentials, access keys, sensitive log entries or personal file paths.
